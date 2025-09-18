@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ponavljanje02", "Ponavljanje02\Ponavljanje02.csproj", "{0018135C-56AB-484F-9AEE-510AD1FEF8DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0018135C-56AB-484F-9AEE-510AD1FEF8DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0018135C-56AB-484F-9AEE-510AD1FEF8DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0018135C-56AB-484F-9AEE-510AD1FEF8DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0018135C-56AB-484F-9AEE-510AD1FEF8DC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {00FBDF01-B753-47E5-95FC-9C7FD12B373D}
+	EndGlobalSection
+EndGlobal
